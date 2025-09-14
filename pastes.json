@@ -12,5 +12,12 @@
     "content": "This should work with auth token",
     "password": "$2b$12$LNTkCbdC4x/4EMCva7mCju5ZURAz7a5i4DX4mRRYd9emUvw5Udzfi",
     "createdAt": "2025-09-14T08:15:07.190Z"
+  },
+  {
+    "id": "ijez61ip1mfjgps82",
+    "title": "Test",
+    "content": "Test",
+    "password": "$2b$12$r3ng68aMRJtXT/MUsxyZYeWD60SJwpMl1cvfpo2t764usUNaSlmO2",
+    "createdAt": "2025-09-14T08:57:59.330Z"
   }
 ]
