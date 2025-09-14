@@ -1,0 +1,16 @@
+[
+  {
+    "id": "j49cro6q3mfjf1r1n",
+    "title": "Test Paste",
+    "content": "This is a test paste content.\nIt has multiple lines.",
+    "password": "$2b$12$oxeD1Ja/3PlSQtLQYqnzLucWGuLy6b12.buRmQJG8JlOv8wPBmRy2",
+    "createdAt": "2025-09-14T08:11:18.443Z"
+  },
+  {
+    "id": "4s8epym8bmfjf6njq",
+    "title": "Authenticated Test",
+    "content": "This should work with auth token",
+    "password": "$2b$12$LNTkCbdC4x/4EMCva7mCju5ZURAz7a5i4DX4mRRYd9emUvw5Udzfi",
+    "createdAt": "2025-09-14T08:15:07.190Z"
+  }
+]
