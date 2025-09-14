@@ -13,8 +13,8 @@ app.use(express.json());
 app.use(express.static('public'));
 
 // Admin credentials from environment variables with bcrypt hashing
-const ADMIN_USERNAME = process.env.ADMIN_USERNAME || 'admin';
-const ADMIN_PASSWORD_HASH = process.env.ADMIN_PASSWORD_HASH || '$2b$12$xeJadaRKq..YqH3HxzgnYeHcWeTI7g2ccvko7e0libKCJwszk6l2e'; // Default: zenlock123
+const ADMIN_USERNAME = process.env.ADMIN_USERNAME || 'zenyth';
+const ADMIN_PASSWORD_HASH = process.env.ADMIN_PASSWORD_HASH || '$2b$12$Cno1Gupjhvk3GED.4PQvSeQ9bmwtK/OxxPXhD7HJIA/hvmNgqOcxG'; // Default: market
 
 // Simple session storage (in production, use Redis or database)
 const activeSessions = new Set();
